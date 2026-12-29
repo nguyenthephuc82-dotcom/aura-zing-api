@@ -1,0 +1,14 @@
+{
+  "name": "aura-zing-api",
+  "version": "1.0.0",
+  "description": "Lightweight Zing MP3 API proxy for Aura Music (Vercel & Render ready)",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "zingmp3-api-full": "^1.0.7"
+  }
+}
